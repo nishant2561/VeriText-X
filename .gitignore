@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Data and model artifacts
+datasets/raw/
+datasets/processed/
+*.pt
+*.pth
+*.pkl
+*.joblib
+!backend/artifacts/tfidf_vectorizer_v1.joblib
+!backend/artifacts/logistic_regression_v1.joblib
+backend/artifacts/distilbert_v1/
+backend/artifacts/distilbert_v2/
+backend/artifacts/multigenerator_v1/
+backend/artifacts/multigenerator_v2/
+backend/artifacts/multigenerator_v3/
+
+# OS files
+Thumbs.db
+.DS_Store

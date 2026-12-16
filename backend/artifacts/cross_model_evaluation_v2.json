@@ -1,0 +1,150 @@
+{
+  "evaluation_id": "veritext-gpt4-heldout-v2",
+  "experiment_status": "corrected_tokenizer_experiment",
+  "previous_transformer_experiment": {
+    "model_id": "veritext-distilbert-v1",
+    "status": "invalid_tokenizer_vocabulary",
+    "reason": "The prior tokenizer had 5 vocabulary entries for a 30,522-token encoder and mapped ordinary text to [UNK].",
+    "prior_comparison_report": "cross_model_evaluation_v1.json"
+  },
+  "dataset": "AH&AITD Figshare article 29144348, version 1",
+  "held_out_ai_source_category": "gpt-4",
+  "same_test_rows_for_both_models": true,
+  "split_counts": {
+    "train": 7863,
+    "validation": 1389,
+    "test": 1802
+  },
+  "split_label_counts": {
+    "train": {
+      "human_written": 3595,
+      "ai_generated": 4268
+    },
+    "validation": {
+      "human_written": 635,
+      "ai_generated": 754
+    },
+    "test": {
+      "human_written": 1058,
+      "ai_generated": 744
+    }
+  },
+  "all_ai_source_labels_in_prepared_data": [
+    "chatgpt",
+    "davinci",
+    "flan_t5",
+    "gpt-3",
+    "gpt-3.5",
+    "gpt-4",
+    "gpt2",
+    "opt-iml",
+    "paraphrase"
+  ],
+  "test_label_counts": {
+    "human_written": 1058,
+    "ai_generated": 744
+  },
+  "test_source_counts": {
+    "opinion statements": 300,
+    "webtext": 89,
+    "answers": 142,
+    "openwebtext": 369,
+    "news articles": 77,
+    "scientific research": 40,
+    "blog": 41,
+    "gpt-4": 744
+  },
+  "test_csv_sha256": "bb51a9c373eaf4b518605b107a7b9f727ee6e54c71631fd83e42c13e943e92e0",
+  "exact_normalized_text_overlap_between_splits": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "preparation_exclusions": {
+    "read": 11580,
+    "over_length_limit": 498,
+    "duplicate_rows": 28,
+    "conflicting_duplicate_groups_removed": 0
+  },
+  "known_leakage_risks": [
+    "The workbook has no documented paired-prompt or topic identifiers, so semantically related examples may cross splits.",
+    "Human and AI texts have different source distributions; source and genre cues may affect scores.",
+    "GPT-4 is a dataset source label, not a precise model-version identifier."
+  ],
+  "models": {
+    "baseline": {
+      "model_id": "veritext-tfidf-logreg-v1",
+      "training_seconds": 11.535970200086012,
+      "hardware": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+        "logical_cpu_count": 12,
+        "training_device": "cpu",
+        "nvidia_gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096"
+      },
+      "test_metrics": {
+        "accuracy": 0.9078801331853497,
+        "precision_ai_generated": 0.8247191011235955,
+        "recall_ai_generated": 0.9865591397849462,
+        "f1_ai_generated": 0.8984088127294981,
+        "roc_auc": 0.98895766001992,
+        "confusion_matrix_labels": [
+          "human-written (0)",
+          "ai-generated (1)"
+        ],
+        "confusion_matrix_rows_true_columns_predicted": [
+          [
+            902,
+            156
+          ],
+          [
+            10,
+            734
+          ]
+        ]
+      }
+    },
+    "transformer": {
+      "model_id": "veritext-distilbert-v2",
+      "training_seconds": 1083.9757816999918,
+      "training_device": "cuda",
+      "hardware": {
+        "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "gpu_memory_bytes": 4294443008,
+        "logical_cpu_count": 12,
+        "system_memory": {
+          "total_gib": 15.73,
+          "available_at_run_end_gib": 3.71
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.7597114317425083,
+        "precision_ai_generated": 0.6321155480033984,
+        "recall_ai_generated": 1.0,
+        "f1_ai_generated": 0.7745965642894326,
+        "roc_auc": 0.9700947212228388,
+        "confusion_matrix_labels": [
+          "human-written (0)",
+          "ai-generated (1)"
+        ],
+        "confusion_matrix_rows_true_columns_predicted": [
+          [
+            625,
+            433
+          ],
+          [
+            0,
+            744
+          ]
+        ]
+      }
+    }
+  },
+  "transformer_minus_baseline_metric_delta": {
+    "accuracy": -0.14816870144284133,
+    "precision_ai_generated": -0.19260355312019706,
+    "recall_ai_generated": 0.013440860215053752,
+    "f1_ai_generated": -0.12381224844006555,
+    "roc_auc": -0.01886293879708123
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "model_id": "veritext-distilbert-v1",
+  "dataset": "AH&AITD Figshare article 29144348 version 1",
+  "pretrained_model": "distilbert/distilbert-base-uncased",
+  "pretrained_model_revision": "959d503e255357cfddd5026befbca649f54b6bfd",
+  "training_split": "datasets/processed/train.csv",
+  "validation_split": "datasets/processed/validation.csv",
+  "test_split_read_during_training": false,
+  "train_rows": 7863,
+  "validation_rows": 1389,
+  "training_label_counts": {
+    "human_written": 3595,
+    "ai_generated": 4268
+  },
+  "validation_label_counts": {
+    "human_written": 635,
+    "ai_generated": 754
+  },
+  "training_csv_sha256": "12560edcc697476cfb4fd4100139c823ebbb9881590477d4fe84fe76782a4ea6",
+  "validation_csv_sha256": "862a4e1ed4d15d258a864af2e4522792ed2959012b32e1680e540b36771fff1d",
+  "exact_text_hash_overlap_train_validation": 0,
+  "max_length": 256,
+  "train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "max_epochs": 3,
+  "best_epoch_by_validation_ai_f1": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "random_seed": 42,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_memory_bytes": 4294443008,
+  "system_memory": {
+    "total_gib": 15.73,
+    "available_at_run_end_gib": 3.26
+  },
+  "logical_cpu_count": 12,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "mixed_precision": true,
+  "model_load_and_setup_seconds": 1.79593250004109,
+  "training_wall_time_seconds": 1175.7374274999602,
+  "transformers_version": "5.19.0",
+  "torch_version": "2.11.0+cu128",
+  "epoch_log": [
+    {
+      "epoch": 1,
+      "mean_training_loss": 0.6915676442712724,
+      "validation": {
+        "accuracy": 0.45716342692584594,
+        "precision_ai_generated": 0.0,
+        "recall_ai_generated": 0.0,
+        "f1_ai_generated": 0.0
+      }
+    },
+    {
+      "epoch": 2,
+      "mean_training_loss": 0.6904478513607387,
+      "validation": {
+        "accuracy": 0.5428365730741541,
+        "precision_ai_generated": 0.5428365730741541,
+        "recall_ai_generated": 1.0,
+        "f1_ai_generated": 0.703686420905273
+      }
+    },
+    {
+      "epoch": 3,
+      "mean_training_loss": 0.6899640722702238,
+      "validation": {
+        "accuracy": 0.5428365730741541,
+        "precision_ai_generated": 0.5428365730741541,
+        "recall_ai_generated": 1.0,
+        "f1_ai_generated": 0.703686420905273
+      }
+    }
+  ],
+  "selected_validation_f1_ai_generated": 0.703686420905273,
+  "test_data_used_for_model_selection": false,
+  "held_out_ai_source": "gpt-4",
+  "known_ai_source_categories_in_prepared_data": [
+    "chatgpt",
+    "davinci",
+    "flan_t5",
+    "gpt-3",
+    "gpt-3.5",
+    "gpt-4",
+    "gpt2",
+    "opt-iml",
+    "paraphrase"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "test_evaluation_started",
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9",
+  "validation_selection_sha256": "c02c2cefe818ca05da46155f1e19c6d5dbc3229e8f82fb8eb6708b0e62bb334a",
+  "note": "Threshold was saved before test evaluation; this marker prevents a second run."
+}

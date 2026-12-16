@@ -1,0 +1,368 @@
+{
+  "experiment_id": "veritext-l2r-v3-logo-baselines-v1",
+  "status": "completed",
+  "test_split_read": true,
+  "folds": {
+    "GPT-3.5-Turbo": {
+      "status": "test_evaluated",
+      "epochs": [
+        {
+          "epoch": 1,
+          "mean_training_loss": 0.41523156099847053,
+          "validation": {
+            "accuracy": 0.9076923076923077,
+            "f1_ai": 0.9379310344827586,
+            "roc_auc": 0.961496407372696,
+            "score_std": 2.645660022348341,
+            "predicted_class_counts": {
+              "human_written": 202,
+              "ai_generated": 578
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.1717171717171717,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                164,
+                34
+              ],
+              [
+                38,
+                544
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 2,
+          "mean_training_loss": 0.14440287711899444,
+          "validation": {
+            "accuracy": 0.8743589743589744,
+            "f1_ai": 0.9209677419354839,
+            "roc_auc": 0.9617740983720365,
+            "score_std": 2.8011890347860766,
+            "predicted_class_counts": {
+              "human_written": 122,
+              "ai_generated": 658
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.4393939393939394,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                111,
+                87
+              ],
+              [
+                11,
+                571
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 3,
+          "mean_training_loss": 0.05929857641521689,
+          "validation": {
+            "accuracy": 0.9051282051282051,
+            "f1_ai": 0.9383333333333334,
+            "roc_auc": 0.9643948071783124,
+            "score_std": 3.6141973847605318,
+            "predicted_class_counts": {
+              "human_written": 162,
+              "ai_generated": 618
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.2777777777777778,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                143,
+                55
+              ],
+              [
+                19,
+                563
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        }
+      ],
+      "selected_epoch": 3
+    },
+    "GPT-4o": {
+      "status": "test_evaluated",
+      "epochs": [
+        {
+          "epoch": 1,
+          "mean_training_loss": 0.42111610469827765,
+          "validation": {
+            "accuracy": 0.8859470468431772,
+            "f1_ai": 0.932285368802902,
+            "roc_auc": 0.9504612451041022,
+            "score_std": 1.9611367126944377,
+            "predicted_class_counts": {
+              "human_written": 112,
+              "ai_generated": 870
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.5,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                99,
+                99
+              ],
+              [
+                13,
+                771
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 2,
+          "mean_training_loss": 0.15430361585262276,
+          "validation": {
+            "accuracy": 0.905295315682281,
+            "f1_ai": 0.9430496019595835,
+            "roc_auc": 0.9585459183673469,
+            "score_std": 2.6936956711398024,
+            "predicted_class_counts": {
+              "human_written": 133,
+              "ai_generated": 849
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.398989898989899,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                119,
+                79
+              ],
+              [
+                14,
+                770
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 3,
+          "mean_training_loss": 0.05959183620098667,
+          "validation": {
+            "accuracy": 0.9134419551934827,
+            "f1_ai": 0.9471064094586186,
+            "roc_auc": 0.9659670686456401,
+            "score_std": 3.242994827582421,
+            "predicted_class_counts": {
+              "human_written": 159,
+              "ai_generated": 823
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.31313131313131315,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                136,
+                62
+              ],
+              [
+                23,
+                761
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        }
+      ],
+      "selected_epoch": 3
+    },
+    "Gemini-1.5-Pro": {
+      "status": "test_evaluated",
+      "epochs": [
+        {
+          "epoch": 1,
+          "mean_training_loss": 0.49784578985400857,
+          "validation": {
+            "accuracy": 0.857429718875502,
+            "f1_ai": 0.912883435582822,
+            "roc_auc": 0.9084390268600795,
+            "score_std": 1.5251045040601754,
+            "predicted_class_counts": {
+              "human_written": 164,
+              "ai_generated": 832
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.4444444444444444,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                110,
+                88
+              ],
+              [
+                54,
+                744
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 2,
+          "mean_training_loss": 0.20020747378506729,
+          "validation": {
+            "accuracy": 0.8955823293172691,
+            "f1_ai": 0.9375,
+            "roc_auc": 0.9584757347915243,
+            "score_std": 2.1936049307589123,
+            "predicted_class_counts": {
+              "human_written": 130,
+              "ai_generated": 866
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.43434343434343436,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                112,
+                86
+              ],
+              [
+                18,
+                780
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 3,
+          "mean_training_loss": 0.08713892965463824,
+          "validation": {
+            "accuracy": 0.8975903614457831,
+            "f1_ai": 0.9391408114558473,
+            "roc_auc": 0.9585453532821953,
+            "score_std": 2.6036284689227305,
+            "predicted_class_counts": {
+              "human_written": 118,
+              "ai_generated": 878
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.4595959595959596,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                107,
+                91
+              ],
+              [
+                11,
+                787
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        }
+      ],
+      "selected_epoch": 3
+    },
+    "Llama-3-70B-Instruct": {
+      "status": "test_evaluated",
+      "epochs": [
+        {
+          "epoch": 1,
+          "mean_training_loss": 0.4754560214491685,
+          "validation": {
+            "accuracy": 0.8448979591836735,
+            "f1_ai": 0.9110070257611241,
+            "roc_auc": 0.9218140484125139,
+            "score_std": 1.3843012162615949,
+            "predicted_class_counts": {
+              "human_written": 54,
+              "ai_generated": 926
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.7474747474747475,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                50,
+                148
+              ],
+              [
+                4,
+                778
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 2,
+          "mean_training_loss": 0.18361372162269926,
+          "validation": {
+            "accuracy": 0.9081632653061225,
+            "f1_ai": 0.9430379746835443,
+            "roc_auc": 0.9567671600919683,
+            "score_std": 2.6682915850680673,
+            "predicted_class_counts": {
+              "human_written": 182,
+              "ai_generated": 798
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.2676767676767677,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                145,
+                53
+              ],
+              [
+                37,
+                745
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        },
+        {
+          "epoch": 3,
+          "mean_training_loss": 0.07758556699678808,
+          "validation": {
+            "accuracy": 0.8928571428571429,
+            "f1_ai": 0.9360146252285192,
+            "roc_auc": 0.9559727711901626,
+            "score_std": 2.7763134257839415,
+            "predicted_class_counts": {
+              "human_written": 121,
+              "ai_generated": 859
+            },
+            "constant_scores": false,
+            "single_class_predictions": false,
+            "false_positive_rate": 0.4595959595959596,
+            "confusion_matrix_true_rows_predicted_columns": [
+              [
+                107,
+                91
+              ],
+              [
+                14,
+                768
+              ]
+            ]
+          },
+          "checkpoint_eligible": true
+        }
+      ],
+      "selected_epoch": 2
+    }
+  },
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9"
+}

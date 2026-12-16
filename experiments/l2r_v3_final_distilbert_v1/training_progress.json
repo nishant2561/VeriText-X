@@ -1,0 +1,154 @@
+{
+  "status": "completed",
+  "epochs": [
+    {
+      "epoch": 1,
+      "mean_training_loss": 0.4451900165584413,
+      "validation": {
+        "sample_count": 1180,
+        "human_count": 198,
+        "ai_count": 982,
+        "accuracy": 0.9033898305084745,
+        "precision_ai_generated": 0.9078947368421053,
+        "recall_ai_generated": 0.9837067209775967,
+        "f1_ai_generated": 0.9442815249266863,
+        "roc_auc": 0.9467485445082187,
+        "human_false_positive_rate": 0.494949494949495,
+        "confusion_matrix_labels": [
+          "human-written (0)",
+          "ai-generated (1)"
+        ],
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            100,
+            98
+          ],
+          [
+            16,
+            966
+          ]
+        ],
+        "threshold_ai_logit_minus_human_logit": 0.0,
+        "threshold_is_calibrated_probability": false,
+        "source_counts": {
+          "human": 198,
+          "GPT-3.5-Turbo": 400,
+          "GPT-4o": 198,
+          "Gemini-1.5-Pro": 184,
+          "Llama-3-70B-Instruct": 200
+        },
+        "domain_counts": {
+          "NewsArticle": 980,
+          "TravelTourism": 200
+        }
+      },
+      "validation_score_std": 1.7229849129831487,
+      "validation_predicted_class_counts": {
+        "0": 116,
+        "1": 1064
+      },
+      "checkpoint_eligible": true
+    },
+    {
+      "epoch": 2,
+      "mean_training_loss": 0.18265139695301302,
+      "validation": {
+        "sample_count": 1180,
+        "human_count": 198,
+        "ai_count": 982,
+        "accuracy": 0.9203389830508475,
+        "precision_ai_generated": 0.9294003868471954,
+        "recall_ai_generated": 0.9786150712830958,
+        "f1_ai_generated": 0.9533730158730159,
+        "roc_auc": 0.9605062848443704,
+        "human_false_positive_rate": 0.3686868686868687,
+        "confusion_matrix_labels": [
+          "human-written (0)",
+          "ai-generated (1)"
+        ],
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            125,
+            73
+          ],
+          [
+            21,
+            961
+          ]
+        ],
+        "threshold_ai_logit_minus_human_logit": 0.0,
+        "threshold_is_calibrated_probability": false,
+        "source_counts": {
+          "human": 198,
+          "GPT-3.5-Turbo": 400,
+          "GPT-4o": 198,
+          "Gemini-1.5-Pro": 184,
+          "Llama-3-70B-Instruct": 200
+        },
+        "domain_counts": {
+          "NewsArticle": 980,
+          "TravelTourism": 200
+        }
+      },
+      "validation_score_std": 2.419510920928223,
+      "validation_predicted_class_counts": {
+        "0": 146,
+        "1": 1034
+      },
+      "checkpoint_eligible": true
+    },
+    {
+      "epoch": 3,
+      "mean_training_loss": 0.06977482330359812,
+      "validation": {
+        "sample_count": 1180,
+        "human_count": 198,
+        "ai_count": 982,
+        "accuracy": 0.9127118644067796,
+        "precision_ai_generated": 0.9181731684110371,
+        "recall_ai_generated": 0.9826883910386965,
+        "f1_ai_generated": 0.9493359567142154,
+        "roc_auc": 0.9572918595321853,
+        "human_false_positive_rate": 0.43434343434343436,
+        "confusion_matrix_labels": [
+          "human-written (0)",
+          "ai-generated (1)"
+        ],
+        "confusion_matrix_true_rows_predicted_columns": [
+          [
+            112,
+            86
+          ],
+          [
+            17,
+            965
+          ]
+        ],
+        "threshold_ai_logit_minus_human_logit": 0.0,
+        "threshold_is_calibrated_probability": false,
+        "source_counts": {
+          "human": 198,
+          "GPT-3.5-Turbo": 400,
+          "GPT-4o": 198,
+          "Gemini-1.5-Pro": 184,
+          "Llama-3-70B-Instruct": 200
+        },
+        "domain_counts": {
+          "NewsArticle": 980,
+          "TravelTourism": 200
+        }
+      },
+      "validation_score_std": 2.713064720667887,
+      "validation_predicted_class_counts": {
+        "0": 129,
+        "1": 1051
+      },
+      "checkpoint_eligible": true
+    }
+  ],
+  "test_rows_read": true,
+  "selected_checkpoint_epoch": 2,
+  "validation_threshold_selected": 3.1534008979797363,
+  "validation_complete": true,
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9"
+}

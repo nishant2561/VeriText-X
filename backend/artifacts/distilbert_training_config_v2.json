@@ -1,0 +1,142 @@
+{
+  "model_id": "veritext-distilbert-v2",
+  "dataset": "AH&AITD Figshare article 29144348 version 1",
+  "pretrained_model": "distilbert/distilbert-base-uncased",
+  "pretrained_model_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "tokenizer_vocab_size": 30522,
+  "model_vocab_size": 30522,
+  "tokenizer_probe": {
+    "text": "VeriText tokenizer vocabulary check",
+    "token_ids": [
+      2310,
+      17625,
+      18413,
+      19204,
+      17629,
+      16188,
+      4638
+    ],
+    "unknown_token_id": 100
+  },
+  "training_split": "datasets/processed/train.csv",
+  "validation_split": "datasets/processed/validation.csv",
+  "test_split_read_during_training": false,
+  "train_rows": 7863,
+  "validation_rows": 1389,
+  "training_label_counts": {
+    "human_written": 3595,
+    "ai_generated": 4268
+  },
+  "validation_label_counts": {
+    "human_written": 635,
+    "ai_generated": 754
+  },
+  "training_csv_sha256": "12560edcc697476cfb4fd4100139c823ebbb9881590477d4fe84fe76782a4ea6",
+  "validation_csv_sha256": "862a4e1ed4d15d258a864af2e4522792ed2959012b32e1680e540b36771fff1d",
+  "exact_text_hash_overlap_train_validation": 0,
+  "max_length": 256,
+  "train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "max_epochs": 3,
+  "best_epoch_by_validation_roc_auc": 2,
+  "checkpoint_selection": "highest validation ROC-AUC, with AI F1 as tie-breaker; constant scores or one-class predictions are ineligible",
+  "best_validation_roc_auc": 0.9294053760521314,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "random_seed": 42,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_memory_bytes": 4294443008,
+  "system_memory": {
+    "total_gib": 15.73,
+    "available_at_run_end_gib": 3.71
+  },
+  "logical_cpu_count": 12,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "mixed_precision": true,
+  "model_load_and_setup_seconds": 14.360048400005326,
+  "training_wall_time_seconds": 1083.9757816999918,
+  "transformers_version": "5.19.0",
+  "torch_version": "2.11.0+cu128",
+  "epoch_log": [
+    {
+      "epoch": 1,
+      "mean_training_loss": 0.5178209479813408,
+      "validation": {
+        "accuracy": 0.7264218862491001,
+        "precision_ai_generated": 0.6709323583180987,
+        "recall_ai_generated": 0.9734748010610079,
+        "f1_ai_generated": 0.7943722943722944,
+        "roc_auc": 0.918396374193279,
+        "ai_margin_std": 1.7555323823935782,
+        "ai_margin_min": -3.236250400543213,
+        "ai_margin_max": 3.584190845489502,
+        "predicted_class_counts": {
+          "human_written": 295,
+          "ai_generated": 1094
+        },
+        "constant_scores": false,
+        "single_class_predictions": false
+      },
+      "checkpoint_eligible": true
+    },
+    {
+      "epoch": 2,
+      "mean_training_loss": 0.24996351465642602,
+      "validation": {
+        "accuracy": 0.7940964722822175,
+        "precision_ai_generated": 0.7412371134020619,
+        "recall_ai_generated": 0.9535809018567639,
+        "f1_ai_generated": 0.834106728538283,
+        "roc_auc": 0.9294053760521314,
+        "ai_margin_std": 3.2007409118738406,
+        "ai_margin_min": -4.807526588439941,
+        "ai_margin_max": 5.400277137756348,
+        "predicted_class_counts": {
+          "human_written": 419,
+          "ai_generated": 970
+        },
+        "constant_scores": false,
+        "single_class_predictions": false
+      },
+      "checkpoint_eligible": true
+    },
+    {
+      "epoch": 3,
+      "mean_training_loss": 0.10889838212856606,
+      "validation": {
+        "accuracy": 0.7991360691144709,
+        "precision_ai_generated": 0.7456049638055843,
+        "recall_ai_generated": 0.9562334217506632,
+        "f1_ai_generated": 0.8378849506101104,
+        "roc_auc": 0.9225255331147267,
+        "ai_margin_std": 3.870957159908444,
+        "ai_margin_min": -5.535843849182129,
+        "ai_margin_max": 6.049309730529785,
+        "predicted_class_counts": {
+          "human_written": 422,
+          "ai_generated": 967
+        },
+        "constant_scores": false,
+        "single_class_predictions": false
+      },
+      "checkpoint_eligible": true
+    }
+  ],
+  "selected_validation_f1_ai_generated": 0.834106728538283,
+  "test_data_used_for_model_selection": false,
+  "checkpoint_selected": true,
+  "held_out_ai_source": "gpt-4",
+  "known_ai_source_categories_in_prepared_data": [
+    "chatgpt",
+    "davinci",
+    "flan_t5",
+    "gpt-3",
+    "gpt-3.5",
+    "gpt-4",
+    "gpt2",
+    "opt-iml",
+    "paraphrase"
+  ]
+}

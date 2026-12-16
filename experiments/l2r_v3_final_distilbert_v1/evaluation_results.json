@@ -1,0 +1,272 @@
+{
+  "experiment_id": "veritext-l2r-v3-final-distilbert-v1",
+  "status": "completed",
+  "model_role": "trained on human text and all four supported generator families; not leave-one-generator-out",
+  "supported_generator_families": [
+    "GPT-3.5-Turbo",
+    "GPT-4o",
+    "Gemini-1.5-Pro",
+    "Llama-3-70B-Instruct"
+  ],
+  "unsupported_generators": [
+    "Claude",
+    "Copilot",
+    "DeepSeek",
+    "Mistral",
+    "Perplexity",
+    "other untested generators"
+  ],
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9",
+  "test_opened_after_checkpoint_and_threshold_fixed": true,
+  "test_scored_once": true,
+  "selected_epoch": 2,
+  "selected_validation_threshold": 3.1534008979797363,
+  "threshold_selection_rule": "Minimize validation human false-positive rate subject to AI recall >= 0.80; ties prefer precision, recall, then higher cutoff.",
+  "threshold_validation_metrics": {
+    "threshold": 3.1534008979797363,
+    "recall_ai": 0.8105906313645621,
+    "human_false_positive_rate": 0.025252525252525252,
+    "precision_ai": 0.9937578027465668,
+    "f1_ai": 0.8928771733034212,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        193,
+        5
+      ],
+      [
+        186,
+        796
+      ]
+    ]
+  },
+  "overall_test_metrics": {
+    "sample_count": 1929,
+    "human_count": 399,
+    "ai_count": 1530,
+    "accuracy": 0.8284085018144116,
+    "precision_ai_generated": 0.9593869731800766,
+    "recall_ai_generated": 0.8183006535947712,
+    "f1_ai_generated": 0.8832451499118166,
+    "roc_auc": 0.9271987157436075,
+    "human_false_positive_rate": 0.13283208020050125,
+    "confusion_matrix_labels": [
+      "human-written (0)",
+      "ai-generated (1)"
+    ],
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        346,
+        53
+      ],
+      [
+        278,
+        1252
+      ]
+    ],
+    "threshold_ai_logit_minus_human_logit": 3.1534008979797363,
+    "threshold_is_calibrated_probability": false,
+    "source_counts": {
+      "human": 399,
+      "GPT-3.5-Turbo": 399,
+      "GPT-4o": 400,
+      "Gemini-1.5-Pro": 331,
+      "Llama-3-70B-Instruct": 400
+    },
+    "domain_counts": {
+      "LiteratureCreativeWriting": 934,
+      "TechnicalWriting": 995
+    }
+  },
+  "per_generator_test_metrics_on_human_plus_source": {
+    "GPT-3.5-Turbo": {
+      "sample_count": 798,
+      "human_count": 399,
+      "ai_count": 399,
+      "accuracy": 0.8709273182957393,
+      "precision_ai_generated": 0.8681592039800995,
+      "recall_ai_generated": 0.87468671679198,
+      "f1_ai_generated": 0.8714107365792759,
+      "roc_auc": 0.9406222322724103,
+      "human_false_positive_rate": 0.13283208020050125,
+      "confusion_matrix_labels": [
+        "human-written (0)",
+        "ai-generated (1)"
+      ],
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          346,
+          53
+        ],
+        [
+          50,
+          349
+        ]
+      ],
+      "threshold_ai_logit_minus_human_logit": 3.1534008979797363,
+      "threshold_is_calibrated_probability": false,
+      "source_counts": {
+        "human": 399,
+        "GPT-3.5-Turbo": 399
+      },
+      "domain_counts": {
+        "LiteratureCreativeWriting": 398,
+        "TechnicalWriting": 400
+      }
+    },
+    "GPT-4o": {
+      "sample_count": 799,
+      "human_count": 399,
+      "ai_count": 400,
+      "accuracy": 0.785982478097622,
+      "precision_ai_generated": 0.8417910447761194,
+      "recall_ai_generated": 0.705,
+      "f1_ai_generated": 0.7673469387755102,
+      "roc_auc": 0.8950563909774436,
+      "human_false_positive_rate": 0.13283208020050125,
+      "confusion_matrix_labels": [
+        "human-written (0)",
+        "ai-generated (1)"
+      ],
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          346,
+          53
+        ],
+        [
+          118,
+          282
+        ]
+      ],
+      "threshold_ai_logit_minus_human_logit": 3.1534008979797363,
+      "threshold_is_calibrated_probability": false,
+      "source_counts": {
+        "human": 399,
+        "GPT-4o": 400
+      },
+      "domain_counts": {
+        "LiteratureCreativeWriting": 399,
+        "TechnicalWriting": 400
+      }
+    },
+    "Gemini-1.5-Pro": {
+      "sample_count": 730,
+      "human_count": 399,
+      "ai_count": 331,
+      "accuracy": 0.8835616438356164,
+      "precision_ai_generated": 0.8494318181818182,
+      "recall_ai_generated": 0.9033232628398792,
+      "f1_ai_generated": 0.8755490483162518,
+      "roc_auc": 0.9546222050594765,
+      "human_false_positive_rate": 0.13283208020050125,
+      "confusion_matrix_labels": [
+        "human-written (0)",
+        "ai-generated (1)"
+      ],
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          346,
+          53
+        ],
+        [
+          32,
+          299
+        ]
+      ],
+      "threshold_ai_logit_minus_human_logit": 3.1534008979797363,
+      "threshold_is_calibrated_probability": false,
+      "source_counts": {
+        "human": 399,
+        "Gemini-1.5-Pro": 331
+      },
+      "domain_counts": {
+        "LiteratureCreativeWriting": 335,
+        "TechnicalWriting": 395
+      }
+    },
+    "Llama-3-70B-Instruct": {
+      "sample_count": 799,
+      "human_count": 399,
+      "ai_count": 400,
+      "accuracy": 0.8360450563204005,
+      "precision_ai_generated": 0.8586666666666667,
+      "recall_ai_generated": 0.805,
+      "f1_ai_generated": 0.8309677419354838,
+      "roc_auc": 0.9232581453634084,
+      "human_false_positive_rate": 0.13283208020050125,
+      "confusion_matrix_labels": [
+        "human-written (0)",
+        "ai-generated (1)"
+      ],
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          346,
+          53
+        ],
+        [
+          78,
+          322
+        ]
+      ],
+      "threshold_ai_logit_minus_human_logit": 3.1534008979797363,
+      "threshold_is_calibrated_probability": false,
+      "source_counts": {
+        "human": 399,
+        "Llama-3-70B-Instruct": 400
+      },
+      "domain_counts": {
+        "LiteratureCreativeWriting": 399,
+        "TechnicalWriting": 400
+      }
+    }
+  },
+  "training_seconds": 516.0633845999837,
+  "inference_timing": {
+    "single_text_batch_size": 1,
+    "warmup_runs": 3,
+    "timed_runs": 20,
+    "median_ms": 9.072999993804842,
+    "p95_ms": 20.997330080717806,
+    "timing_text_source": "one training example; no text saved"
+  },
+  "model_artifact_size_bytes": 268545339,
+  "model_artifact_size_mib": 256.10479259490967,
+  "model_file_sha256": {
+    "config.json": "c41de8916dce18fe245480871eb560e2cac5c7e3116b7ebad79ac31bddac6bf1",
+    "model.safetensors": "17d821828f8dff4dd28763217a7b09adc3bcabcd5dedf51b5bbcffc853b095b1",
+    "tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+    "tokenizer_config.json": "b568faa40e8980cc2daf9019ca9e631972ad6cb9835068fb1106a3b8b4c83c1b"
+  },
+  "inference_requirements": {
+    "python_packages": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.19.0"
+    },
+    "tokenizer_and_weights": "load from local artifacts/model; no runtime download required",
+    "maximum_tokens": 256,
+    "tested_batch_size": 1,
+    "device_used": "cuda",
+    "cpu_fallback_available_in_code": true,
+    "gpu_required": false,
+    "score_note": "Raw logit margin and selected cutoff are uncalibrated; not probabilities."
+  },
+  "package_versions": {
+    "python": "3.14.3",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.19.0",
+    "scikit_learn": "1.9.1"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 12,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_memory_mib": 4096
+  },
+  "preservation_verified_before_test": true,
+  "prior_project_outputs_unchanged": true,
+  "known_limitations": [
+    "The final model sees all four supported generator families during training and is not an unseen-generator test model.",
+    "The test domains are held out; domain/topic shift is confounded with generator shift.",
+    "The dataset does not provide stable shared prompt IDs across sources."
+  ]
+}

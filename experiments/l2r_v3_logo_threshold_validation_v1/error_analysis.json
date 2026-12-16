@@ -1,0 +1,872 @@
+{
+  "text_content_saved": false,
+  "selection_or_threshold_tuning_used_test": false,
+  "representative_examples": {
+    "GPT-3.5-Turbo/tfidf_logistic": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.4925330535927122,
+          "selected_threshold": 0.39190212036756306,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.4697409554142478,
+          "selected_threshold": 0.39190212036756306,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "0490a5ada506b8cad9159beb3729560d08aba475d2e555ecddb66b0f71bd3aaf",
+          "source": "GPT-3.5-Turbo",
+          "domain": "TechnicalWriting",
+          "model_score": 0.38279805107485476,
+          "selected_threshold": 0.39190212036756306,
+          "character_count": 742,
+          "word_count": 122,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 17.43,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "0bbcd261ab7d769e4133f9e349529a2b259c90a04178446da0b96891b441bb97",
+          "source": "GPT-3.5-Turbo",
+          "domain": "TechnicalWriting",
+          "model_score": 0.3761299716598866,
+          "selected_threshold": 0.39190212036756306,
+          "character_count": 1732,
+          "word_count": 261,
+          "sentence_count_estimate": 12,
+          "average_words_per_sentence_estimate": 21.75,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "GPT-3.5-Turbo/tfidf_svm": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": -0.11914966405243095,
+          "selected_threshold": -0.399814618363838,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": -0.10851297946634479,
+          "selected_threshold": -0.399814618363838,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "0490a5ada506b8cad9159beb3729560d08aba475d2e555ecddb66b0f71bd3aaf",
+          "source": "GPT-3.5-Turbo",
+          "domain": "TechnicalWriting",
+          "model_score": -0.5859685107769256,
+          "selected_threshold": -0.399814618363838,
+          "character_count": 742,
+          "word_count": 122,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 17.43,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "0dc5ee9a38ed228329524fc9f219d2313e6837c49bd88889b79a651360b3f897",
+          "source": "GPT-3.5-Turbo",
+          "domain": "TechnicalWriting",
+          "model_score": -0.6066294808830364,
+          "selected_threshold": -0.399814618363838,
+          "character_count": 869,
+          "word_count": 147,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 21.0,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "GPT-3.5-Turbo/distilbert": {
+      "false_positives": [
+        {
+          "text_sha256": "03cc84b81bf4f7121091bcfd4e6a9ece654cf28e89650f49f937b34950a831d6",
+          "source": "human",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 5.132354259490967,
+          "selected_threshold": 4.151040077209473,
+          "character_count": 2134,
+          "word_count": 405,
+          "sentence_count_estimate": 30,
+          "average_words_per_sentence_estimate": 13.5,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "084e618afb1e6c28c7d953001cc9ea5bb975632a1b2b22158838fb70828097c4",
+          "source": "human",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 4.837625503540039,
+          "selected_threshold": 4.151040077209473,
+          "character_count": 2471,
+          "word_count": 445,
+          "sentence_count_estimate": 34,
+          "average_words_per_sentence_estimate": 13.09,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "0490a5ada506b8cad9159beb3729560d08aba475d2e555ecddb66b0f71bd3aaf",
+          "source": "GPT-3.5-Turbo",
+          "domain": "TechnicalWriting",
+          "model_score": 3.138474464416504,
+          "selected_threshold": 4.151040077209473,
+          "character_count": 742,
+          "word_count": 122,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 17.43,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "0bbcd261ab7d769e4133f9e349529a2b259c90a04178446da0b96891b441bb97",
+          "source": "GPT-3.5-Turbo",
+          "domain": "TechnicalWriting",
+          "model_score": 0.7265262603759766,
+          "selected_threshold": 4.151040077209473,
+          "character_count": 1732,
+          "word_count": 261,
+          "sentence_count_estimate": 12,
+          "average_words_per_sentence_estimate": 21.75,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "GPT-4o/tfidf_logistic": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.49606418055610296,
+          "selected_threshold": 0.4276765243897023,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.5317810301664134,
+          "selected_threshold": 0.4276765243897023,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "072bdb7ca16e2ee0f5ca207f549381de7c8235cca6de75ac393cd1e70a9507cd",
+          "source": "GPT-4o",
+          "domain": "TechnicalWriting",
+          "model_score": 0.3062074040029762,
+          "selected_threshold": 0.4276765243897023,
+          "character_count": 1402,
+          "word_count": 216,
+          "sentence_count_estimate": 8,
+          "average_words_per_sentence_estimate": 27.0,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "1415fa9f26fd70f26e20ec635f6f2cc79d65f3032455b0877791794f1faa32f5",
+          "source": "GPT-4o",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 0.42102578130087925,
+          "selected_threshold": 0.4276765243897023,
+          "character_count": 2054,
+          "word_count": 369,
+          "sentence_count_estimate": 26,
+          "average_words_per_sentence_estimate": 14.19,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "GPT-4o/tfidf_svm": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.005895829100874682,
+          "selected_threshold": -0.23784632356603122,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.17175627884558423,
+          "selected_threshold": -0.23784632356603122,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "00de3145ab04a4fde995c9e6ebcb269f2226427674bf666831574d664d1c33fa",
+          "source": "GPT-4o",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": -0.34558879460402153,
+          "selected_threshold": -0.23784632356603122,
+          "character_count": 1572,
+          "word_count": 262,
+          "sentence_count_estimate": 11,
+          "average_words_per_sentence_estimate": 23.82,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "04ca55ddfc2bd585ada4e00355bb895cac01bc37a5fd910c62fdd381db99d1de",
+          "source": "GPT-4o",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": -0.3783341411598573,
+          "selected_threshold": -0.23784632356603122,
+          "character_count": 1114,
+          "word_count": 203,
+          "sentence_count_estimate": 18,
+          "average_words_per_sentence_estimate": 11.28,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "GPT-4o/distilbert": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 5.165217399597168,
+          "selected_threshold": 4.579586505889893,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "02fb20f5dade755d91989b6e9a0a19a66b28ed52d77b7b37b0c53aa9ba5eedd5",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 5.455129623413086,
+          "selected_threshold": 4.579586505889893,
+          "character_count": 1216,
+          "word_count": 168,
+          "sentence_count_estimate": 6,
+          "average_words_per_sentence_estimate": 28.0,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "062790caf2614a5e033e4a3898ee47e98e43587b316ba34180fecd5e7dfb8ec7",
+          "source": "GPT-4o",
+          "domain": "TechnicalWriting",
+          "model_score": 4.148231506347656,
+          "selected_threshold": 4.579586505889893,
+          "character_count": 1074,
+          "word_count": 183,
+          "sentence_count_estimate": 8,
+          "average_words_per_sentence_estimate": 22.88,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "072bdb7ca16e2ee0f5ca207f549381de7c8235cca6de75ac393cd1e70a9507cd",
+          "source": "GPT-4o",
+          "domain": "TechnicalWriting",
+          "model_score": 2.362873077392578,
+          "selected_threshold": 4.579586505889893,
+          "character_count": 1402,
+          "word_count": 216,
+          "sentence_count_estimate": 8,
+          "average_words_per_sentence_estimate": 27.0,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "Gemini-1.5-Pro/tfidf_logistic": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.4839832825427052,
+          "selected_threshold": 0.4072649759996282,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.4820851496985112,
+          "selected_threshold": 0.4072649759996282,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "08bbe0b8359fdd738432e5e3999d0bb25be7fdd087a62e092ed91fadef7c50f4",
+          "source": "Gemini-1.5-Pro",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 0.35512124216466956,
+          "selected_threshold": 0.4072649759996282,
+          "character_count": 1152,
+          "word_count": 214,
+          "sentence_count_estimate": 13,
+          "average_words_per_sentence_estimate": 16.46,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "29764d84949ce6be2b8d0954983529026a389316e6bb37e54266f25b1b80a7ce",
+          "source": "Gemini-1.5-Pro",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 0.3662706658453599,
+          "selected_threshold": 0.4072649759996282,
+          "character_count": 1727,
+          "word_count": 283,
+          "sentence_count_estimate": 34,
+          "average_words_per_sentence_estimate": 8.32,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "Gemini-1.5-Pro/tfidf_svm": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": -0.03478555967702712,
+          "selected_threshold": -0.30184855630849633,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": -0.03903675638068599,
+          "selected_threshold": -0.30184855630849633,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "08bbe0b8359fdd738432e5e3999d0bb25be7fdd087a62e092ed91fadef7c50f4",
+          "source": "Gemini-1.5-Pro",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": -0.7680177915800324,
+          "selected_threshold": -0.30184855630849633,
+          "character_count": 1152,
+          "word_count": 214,
+          "sentence_count_estimate": 13,
+          "average_words_per_sentence_estimate": 16.46,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "09f1af216b5fdb5d61523479d66ff5539255a8b07d94d82cca5bf4398b5e21a0",
+          "source": "Gemini-1.5-Pro",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": -0.3240728500087628,
+          "selected_threshold": -0.30184855630849633,
+          "character_count": 1067,
+          "word_count": 180,
+          "sentence_count_estimate": 20,
+          "average_words_per_sentence_estimate": 9.0,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "Gemini-1.5-Pro/distilbert": {
+      "false_positives": [
+        {
+          "text_sha256": "02fb20f5dade755d91989b6e9a0a19a66b28ed52d77b7b37b0c53aa9ba5eedd5",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 3.83192777633667,
+          "selected_threshold": 3.791203498840332,
+          "character_count": 1216,
+          "word_count": 168,
+          "sentence_count_estimate": 6,
+          "average_words_per_sentence_estimate": 28.0,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "09ca0e8344e80c0440f4e7f8a4a763c2c0aca8c28f645d6c36ff7b9cf6e16e67",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 3.9176270961761475,
+          "selected_threshold": 3.791203498840332,
+          "character_count": 773,
+          "word_count": 106,
+          "sentence_count_estimate": 5,
+          "average_words_per_sentence_estimate": 21.2,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "051bdd0cbcfeb203e4ee227e74c8e52d7bb24adc813b38b621892794046aee60",
+          "source": "Gemini-1.5-Pro",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 3.246367931365967,
+          "selected_threshold": 3.791203498840332,
+          "character_count": 1825,
+          "word_count": 321,
+          "sentence_count_estimate": 28,
+          "average_words_per_sentence_estimate": 11.46,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "0b032be54a464f5a07575e504a61ef010a60f5129856d85fd23c97e39063f9fd",
+          "source": "Gemini-1.5-Pro",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 1.2504587173461914,
+          "selected_threshold": 3.791203498840332,
+          "character_count": 1963,
+          "word_count": 340,
+          "sentence_count_estimate": 23,
+          "average_words_per_sentence_estimate": 14.78,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "Llama-3-70B-Instruct/tfidf_logistic": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.4790977163661992,
+          "selected_threshold": 0.41450642288654865,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 0.447596397252894,
+          "selected_threshold": 0.41450642288654865,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "024614c83d18fc615b8198d0c672750daeeeb9e1a3b7473a48947f2eb4cae8ab",
+          "source": "Llama-3-70B-Instruct",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 0.4112755931204167,
+          "selected_threshold": 0.41450642288654865,
+          "character_count": 908,
+          "word_count": 163,
+          "sentence_count_estimate": 9,
+          "average_words_per_sentence_estimate": 18.11,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "05b47124871947c45aa91649fdf2e54587b6c49222b683eaaf2e5291e521c8c7",
+          "source": "Llama-3-70B-Instruct",
+          "domain": "TechnicalWriting",
+          "model_score": 0.2633082382697681,
+          "selected_threshold": 0.41450642288654865,
+          "character_count": 1006,
+          "word_count": 151,
+          "sentence_count_estimate": 5,
+          "average_words_per_sentence_estimate": 30.2,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "Llama-3-70B-Instruct/tfidf_svm": {
+      "false_positives": [
+        {
+          "text_sha256": "00b9555ad781a9aee1ed0ccad08fa622bd3359f00896fefc7ab41dd137a72bf6",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": -0.167954276529352,
+          "selected_threshold": -0.26023162096216346,
+          "character_count": 519,
+          "word_count": 77,
+          "sentence_count_estimate": 3,
+          "average_words_per_sentence_estimate": 25.67,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "01257ab88a932387bc2f3e4491d1065a3bd3e991405b633aff54a780193cf574",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": -0.19477003962810427,
+          "selected_threshold": -0.26023162096216346,
+          "character_count": 1132,
+          "word_count": 167,
+          "sentence_count_estimate": 7,
+          "average_words_per_sentence_estimate": 23.86,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "005d43d6177e964a2dcb3f100a9db9780559a84bcd315a1e42dc24cb68385478",
+          "source": "Llama-3-70B-Instruct",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": -0.41435799746625523,
+          "selected_threshold": -0.26023162096216346,
+          "character_count": 1903,
+          "word_count": 356,
+          "sentence_count_estimate": 23,
+          "average_words_per_sentence_estimate": 15.48,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "010dce00dc7c745833b15acffc2c0878514cd087c62ea86f42db353031b2e428",
+          "source": "Llama-3-70B-Instruct",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": -0.38117666179029064,
+          "selected_threshold": -0.26023162096216346,
+          "character_count": 2507,
+          "word_count": 448,
+          "sentence_count_estimate": 34,
+          "average_words_per_sentence_estimate": 13.18,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    },
+    "Llama-3-70B-Instruct/distilbert": {
+      "false_positives": [
+        {
+          "text_sha256": "03cc84b81bf4f7121091bcfd4e6a9ece654cf28e89650f49f937b34950a831d6",
+          "source": "human",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 2.7520904541015625,
+          "selected_threshold": 2.3806915283203125,
+          "character_count": 2134,
+          "word_count": 405,
+          "sentence_count_estimate": 30,
+          "average_words_per_sentence_estimate": 13.5,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "09ca0e8344e80c0440f4e7f8a4a763c2c0aca8c28f645d6c36ff7b9cf6e16e67",
+          "source": "human",
+          "domain": "TechnicalWriting",
+          "model_score": 2.4376320838928223,
+          "selected_threshold": 2.3806915283203125,
+          "character_count": 773,
+          "word_count": 106,
+          "sentence_count_estimate": 5,
+          "average_words_per_sentence_estimate": 21.2,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        }
+      ],
+      "false_negatives": [
+        {
+          "text_sha256": "05b47124871947c45aa91649fdf2e54587b6c49222b683eaaf2e5291e521c8c7",
+          "source": "Llama-3-70B-Instruct",
+          "domain": "TechnicalWriting",
+          "model_score": -1.2414162158966064,
+          "selected_threshold": 2.3806915283203125,
+          "character_count": 1006,
+          "word_count": 151,
+          "sentence_count_estimate": 5,
+          "average_words_per_sentence_estimate": 30.2,
+          "has_quote_marks": false,
+          "has_list_marker": false
+        },
+        {
+          "text_sha256": "05f5f21d1d674ea6119cc8b904e2adc4cdae11dd381fffc608880b8245cc8122",
+          "source": "Llama-3-70B-Instruct",
+          "domain": "LiteratureCreativeWriting",
+          "model_score": 1.5869977474212646,
+          "selected_threshold": 2.3806915283203125,
+          "character_count": 861,
+          "word_count": 167,
+          "sentence_count_estimate": 25,
+          "average_words_per_sentence_estimate": 6.68,
+          "has_quote_marks": true,
+          "has_list_marker": false
+        }
+      ]
+    }
+  },
+  "aggregate_errors": {
+    "GPT-3.5-Turbo/tfidf_logistic": {
+      "false_positive_count": 271,
+      "false_negative_count": 17,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 157,
+        "TechnicalWriting": 114
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 5,
+        "TechnicalWriting": 12
+      },
+      "false_positive_median_words": 202.0,
+      "false_negative_median_words": 129.0
+    },
+    "GPT-3.5-Turbo/tfidf_svm": {
+      "false_positive_count": 221,
+      "false_negative_count": 23,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 124,
+        "TechnicalWriting": 97
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 9,
+        "TechnicalWriting": 14
+      },
+      "false_positive_median_words": 199.0,
+      "false_negative_median_words": 125.0
+    },
+    "GPT-3.5-Turbo/distilbert": {
+      "false_positive_count": 60,
+      "false_negative_count": 45,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 21,
+        "TechnicalWriting": 39
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 16,
+        "TechnicalWriting": 29
+      },
+      "false_positive_median_words": 157.5,
+      "false_negative_median_words": 122.0
+    },
+    "GPT-4o/tfidf_logistic": {
+      "false_positive_count": 199,
+      "false_negative_count": 34,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 122,
+        "TechnicalWriting": 77
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 19,
+        "TechnicalWriting": 15
+      },
+      "false_positive_median_words": 203.0,
+      "false_negative_median_words": 199.0
+    },
+    "GPT-4o/tfidf_svm": {
+      "false_positive_count": 146,
+      "false_negative_count": 59,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 87,
+        "TechnicalWriting": 59
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 39,
+        "TechnicalWriting": 20
+      },
+      "false_positive_median_words": 198.0,
+      "false_negative_median_words": 210.0
+    },
+    "GPT-4o/distilbert": {
+      "false_positive_count": 50,
+      "false_negative_count": 99,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 11,
+        "TechnicalWriting": 39
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 73,
+        "TechnicalWriting": 26
+      },
+      "false_positive_median_words": 138.5,
+      "false_negative_median_words": 236.0
+    },
+    "Gemini-1.5-Pro/tfidf_logistic": {
+      "false_positive_count": 136,
+      "false_negative_count": 13,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 52,
+        "TechnicalWriting": 84
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 13
+      },
+      "false_positive_median_words": 163.0,
+      "false_negative_median_words": 236.0
+    },
+    "Gemini-1.5-Pro/tfidf_svm": {
+      "false_positive_count": 100,
+      "false_negative_count": 23,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 43,
+        "TechnicalWriting": 57
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 22,
+        "TechnicalWriting": 1
+      },
+      "false_positive_median_words": 160.0,
+      "false_negative_median_words": 233.0
+    },
+    "Gemini-1.5-Pro/distilbert": {
+      "false_positive_count": 58,
+      "false_negative_count": 46,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 5,
+        "TechnicalWriting": 53
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 39,
+        "TechnicalWriting": 7
+      },
+      "false_positive_median_words": 138.5,
+      "false_negative_median_words": 280.5
+    },
+    "Llama-3-70B-Instruct/tfidf_logistic": {
+      "false_positive_count": 163,
+      "false_negative_count": 46,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 101,
+        "TechnicalWriting": 62
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 25,
+        "TechnicalWriting": 21
+      },
+      "false_positive_median_words": 205.0,
+      "false_negative_median_words": 182.5
+    },
+    "Llama-3-70B-Instruct/tfidf_svm": {
+      "false_positive_count": 94,
+      "false_negative_count": 72,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 54,
+        "TechnicalWriting": 40
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 46,
+        "TechnicalWriting": 26
+      },
+      "false_positive_median_words": 198.0,
+      "false_negative_median_words": 194.0
+    },
+    "Llama-3-70B-Instruct/distilbert": {
+      "false_positive_count": 43,
+      "false_negative_count": 68,
+      "false_positive_domains": {
+        "LiteratureCreativeWriting": 18,
+        "TechnicalWriting": 25
+      },
+      "false_negative_domains": {
+        "LiteratureCreativeWriting": 35,
+        "TechnicalWriting": 33
+      },
+      "false_positive_median_words": 169.0,
+      "false_negative_median_words": 198.5
+    }
+  },
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9"
+}

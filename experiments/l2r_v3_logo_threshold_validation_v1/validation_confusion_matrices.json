@@ -1,0 +1,394 @@
+{
+  "GPT-3.5-Turbo": {
+    "tfidf_logistic": {
+      "existing_default": [
+        [
+          184,
+          14
+        ],
+        [
+          326,
+          256
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          75,
+          123
+        ],
+        [
+          30,
+          552
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          140,
+          58
+        ],
+        [
+          116,
+          466
+        ]
+      ]
+    },
+    "tfidf_svm": {
+      "existing_default": [
+        [
+          190,
+          8
+        ],
+        [
+          311,
+          271
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          81,
+          117
+        ],
+        [
+          23,
+          559
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          157,
+          41
+        ],
+        [
+          116,
+          466
+        ]
+      ]
+    },
+    "distilbert": {
+      "existing_default": [
+        [
+          143,
+          55
+        ],
+        [
+          19,
+          563
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          148,
+          50
+        ],
+        [
+          19,
+          563
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          192,
+          6
+        ],
+        [
+          112,
+          470
+        ]
+      ]
+    }
+  },
+  "GPT-4o": {
+    "tfidf_logistic": {
+      "existing_default": [
+        [
+          185,
+          13
+        ],
+        [
+          318,
+          466
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          76,
+          122
+        ],
+        [
+          28,
+          756
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          159,
+          39
+        ],
+        [
+          149,
+          635
+        ]
+      ]
+    },
+    "tfidf_svm": {
+      "existing_default": [
+        [
+          186,
+          12
+        ],
+        [
+          293,
+          491
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          105,
+          93
+        ],
+        [
+          39,
+          745
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          165,
+          33
+        ],
+        [
+          154,
+          630
+        ]
+      ]
+    },
+    "distilbert": {
+      "existing_default": [
+        [
+          136,
+          62
+        ],
+        [
+          23,
+          761
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          150,
+          48
+        ],
+        [
+          28,
+          756
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          192,
+          6
+        ],
+        [
+          147,
+          637
+        ]
+      ]
+    }
+  },
+  "Gemini-1.5-Pro": {
+    "tfidf_logistic": {
+      "existing_default": [
+        [
+          191,
+          7
+        ],
+        [
+          443,
+          355
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          79,
+          119
+        ],
+        [
+          18,
+          780
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          152,
+          46
+        ],
+        [
+          159,
+          639
+        ]
+      ]
+    },
+    "tfidf_svm": {
+      "existing_default": [
+        [
+          191,
+          7
+        ],
+        [
+          383,
+          415
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          90,
+          108
+        ],
+        [
+          26,
+          772
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          158,
+          40
+        ],
+        [
+          159,
+          639
+        ]
+      ]
+    },
+    "distilbert": {
+      "existing_default": [
+        [
+          107,
+          91
+        ],
+        [
+          11,
+          787
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          141,
+          57
+        ],
+        [
+          25,
+          773
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          188,
+          10
+        ],
+        [
+          155,
+          643
+        ]
+      ]
+    }
+  },
+  "Llama-3-70B-Instruct": {
+    "tfidf_logistic": {
+      "existing_default": [
+        [
+          188,
+          10
+        ],
+        [
+          351,
+          431
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          74,
+          124
+        ],
+        [
+          20,
+          762
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          159,
+          39
+        ],
+        [
+          154,
+          628
+        ]
+      ]
+    },
+    "tfidf_svm": {
+      "existing_default": [
+        [
+          193,
+          5
+        ],
+        [
+          311,
+          471
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          95,
+          103
+        ],
+        [
+          34,
+          748
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          169,
+          29
+        ],
+        [
+          156,
+          626
+        ]
+      ]
+    },
+    "distilbert": {
+      "existing_default": [
+        [
+          145,
+          53
+        ],
+        [
+          37,
+          745
+        ]
+      ],
+      "validation_best_f1": [
+        [
+          141,
+          57
+        ],
+        [
+          28,
+          754
+        ]
+      ],
+      "recommended_operating_point": [
+        [
+          188,
+          10
+        ],
+        [
+          153,
+          629
+        ]
+      ]
+    }
+  }
+}

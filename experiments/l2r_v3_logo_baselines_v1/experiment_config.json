@@ -1,0 +1,266 @@
+{
+  "experiment_id": "veritext-l2r-v3-logo-baselines-v1",
+  "seed": 42,
+  "data_source": "datasets\\processed\\multigenerator_l2r_v3",
+  "dataset": "Learning to Rewrite (L2R) multi-generator corpus",
+  "source_repository_commit": "2e0f258faa442b26ff3d28aeddcb13323b6496e3",
+  "dataset_manifest_sha256": "35e4335810f9103efc4f7dd05419698f1524339e7ff833f395360cae03451c47",
+  "train_csv_sha256": "3e0265180437ac7271e47d80d238d2ab93fc5e26c4532e6581d28b2d7a53914f",
+  "validation_csv_sha256": "0b3706ac789b20232f3e0f2d4128ff89d44ca7a1032b40c246c809db0d92e18c",
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9",
+  "label_mapping": {
+    "0": "human-written",
+    "1": "ai-generated"
+  },
+  "generator_labels": [
+    "GPT-3.5-Turbo",
+    "GPT-4o",
+    "Gemini-1.5-Pro",
+    "Llama-3-70B-Instruct"
+  ],
+  "split_method": "Fixed group split by the entire domain: 9 training, 2 validation, and 2 test domains. The source files have no stable shared text IDs, so list positions are not treated as paired IDs.",
+  "domain_assignment": {
+    "train": [
+      "ArtCulture",
+      "Business",
+      "Code",
+      "EducationMaterial",
+      "Environmental",
+      "FoodCusine",
+      "GovernmentPublic",
+      "LegalDocument",
+      "MedicalText"
+    ],
+    "validation": [
+      "NewsArticle",
+      "TravelTourism"
+    ],
+    "test": [
+      "LiteratureCreativeWriting",
+      "TechnicalWriting"
+    ]
+  },
+  "split_counts": {
+    "train": 3454,
+    "validation": 1180,
+    "test": 1929
+  },
+  "fold_strategy": "For each held-out generator, train on the existing training split's human rows and other AI rows; exclude the held-out generator's AI rows from validation and use validation ROC-AUC for DistilBERT epoch selection; final test subset contains only human rows and AI rows from that held-out generator.",
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 100000,
+    "sublinear_tf": true
+  },
+  "logistic_regression": {
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "linear_svm": {
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "transformer": {
+    "model_id": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "epochs_max": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "max_length": 256,
+    "train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "checkpoint_selection": "highest validation ROC-AUC, F1 tie-break; reject constant scores or single-class predictions",
+    "score_for_roc_auc": "logit_ai - logit_human (continuous, uncalibrated)"
+  },
+  "python_version": "3.14.3",
+  "scikit_learn_version": "1.9.1",
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 12,
+    "nvidia_gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_memory_mib": 4096
+  },
+  "prior_result_sha256_before_run": {
+    "backend\\artifacts\\baseline_metrics_v1.json": "d6fd594dfab78fc773bb5503bf4be0c0e130d43d6366718a470ccdf3a4d32002",
+    "backend\\artifacts\\cross_model_evaluation_v2.json": "296d9512c16df07ca4a2413a85e8bd31f4f44f58144742fcd037be47d875ef38",
+    "backend\\artifacts\\transformer_metrics_v2.json": "185aa82938efeb42083bc47c7a428763d383ef5837c57f5acdfa5bf28720e5cf",
+    "backend\\artifacts\\multigenerator_v3\\metrics.json": "6d4d9ccddde72e6caac6c347efbc69fb2e294ad6c11737bbbcf63ce434eb603e"
+  },
+  "known_design_limitations": [
+    "The source files do not provide stable prompt identifiers shared across generators.",
+    "The fixed test split uses held-out domains; generator shift and domain/topic shift are confounded.",
+    "Training data is AI-downsampled and validation/test retain their original natural class distributions."
+  ],
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "5.19.0",
+  "cuda_available": true,
+  "active_gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "tokenizer_vocab_size": 30522,
+  "folds": {
+    "GPT-3.5-Turbo": {
+      "training_rows": 3022,
+      "train_labels": {
+        "0": 1727,
+        "1": 1295
+      },
+      "training_sources": {
+        "human": 1727,
+        "GPT-4o": 432,
+        "Gemini-1.5-Pro": 432,
+        "Llama-3-70B-Instruct": 431
+      },
+      "training_domains": {
+        "Business": 336,
+        "LegalDocument": 347,
+        "EducationMaterial": 361,
+        "FoodCusine": 342,
+        "Environmental": 321,
+        "MedicalText": 328,
+        "GovernmentPublic": 367,
+        "Code": 288,
+        "ArtCulture": 332
+      },
+      "validation_rows": 780,
+      "validation_labels": {
+        "0": 198,
+        "1": 582
+      },
+      "validation_sources": {
+        "human": 198,
+        "GPT-4o": 198,
+        "Gemini-1.5-Pro": 184,
+        "Llama-3-70B-Instruct": 200
+      },
+      "validation_domains": {
+        "NewsArticle": 780
+      },
+      "held_out_source_absent_from_train_and_validation": true
+    },
+    "GPT-4o": {
+      "training_rows": 3022,
+      "train_labels": {
+        "0": 1727,
+        "1": 1295
+      },
+      "training_sources": {
+        "human": 1727,
+        "GPT-3.5-Turbo": 432,
+        "Gemini-1.5-Pro": 432,
+        "Llama-3-70B-Instruct": 431
+      },
+      "training_domains": {
+        "Business": 339,
+        "LegalDocument": 343,
+        "EducationMaterial": 349,
+        "FoodCusine": 344,
+        "MedicalText": 340,
+        "GovernmentPublic": 368,
+        "Environmental": 306,
+        "ArtCulture": 341,
+        "Code": 292
+      },
+      "validation_rows": 982,
+      "validation_labels": {
+        "0": 198,
+        "1": 784
+      },
+      "validation_sources": {
+        "human": 198,
+        "GPT-3.5-Turbo": 400,
+        "Gemini-1.5-Pro": 184,
+        "Llama-3-70B-Instruct": 200
+      },
+      "validation_domains": {
+        "NewsArticle": 782,
+        "TravelTourism": 200
+      },
+      "held_out_source_absent_from_train_and_validation": true
+    },
+    "Gemini-1.5-Pro": {
+      "training_rows": 3022,
+      "train_labels": {
+        "0": 1727,
+        "1": 1295
+      },
+      "training_sources": {
+        "human": 1727,
+        "GPT-4o": 432,
+        "GPT-3.5-Turbo": 432,
+        "Llama-3-70B-Instruct": 431
+      },
+      "training_domains": {
+        "Business": 337,
+        "LegalDocument": 349,
+        "EducationMaterial": 345,
+        "Environmental": 322,
+        "FoodCusine": 331,
+        "MedicalText": 333,
+        "GovernmentPublic": 364,
+        "ArtCulture": 348,
+        "Code": 293
+      },
+      "validation_rows": 996,
+      "validation_labels": {
+        "0": 198,
+        "1": 798
+      },
+      "validation_sources": {
+        "human": 198,
+        "GPT-3.5-Turbo": 400,
+        "GPT-4o": 198,
+        "Llama-3-70B-Instruct": 200
+      },
+      "validation_domains": {
+        "NewsArticle": 796,
+        "TravelTourism": 200
+      },
+      "held_out_source_absent_from_train_and_validation": true
+    },
+    "Llama-3-70B-Instruct": {
+      "training_rows": 3023,
+      "train_labels": {
+        "0": 1727,
+        "1": 1296
+      },
+      "training_sources": {
+        "human": 1727,
+        "GPT-4o": 432,
+        "GPT-3.5-Turbo": 432,
+        "Gemini-1.5-Pro": 432
+      },
+      "training_domains": {
+        "Business": 340,
+        "LegalDocument": 347,
+        "EducationMaterial": 348,
+        "FoodCusine": 346,
+        "Environmental": 313,
+        "MedicalText": 333,
+        "GovernmentPublic": 360,
+        "ArtCulture": 336,
+        "Code": 300
+      },
+      "validation_rows": 980,
+      "validation_labels": {
+        "0": 198,
+        "1": 782
+      },
+      "validation_sources": {
+        "human": 198,
+        "GPT-3.5-Turbo": 400,
+        "GPT-4o": 198,
+        "Gemini-1.5-Pro": 184
+      },
+      "validation_domains": {
+        "NewsArticle": 780,
+        "TravelTourism": 200
+      },
+      "held_out_source_absent_from_train_and_validation": true
+    }
+  },
+  "test_hash_computed_after_checkpoint_selection": true
+}

@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #e2e8f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  background: #080d18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.dashboard-shell {
+  background:
+    radial-gradient(ellipse at 80% -15%, rgba(79, 70, 229, 0.12), transparent 38rem),
+    radial-gradient(ellipse at 10% 28%, rgba(30, 64, 175, 0.055), transparent 32rem),
+    #080d18;
+}
+
+.panel {
+  border: 1px solid rgba(51, 65, 85, 0.72);
+  background: linear-gradient(145deg, rgba(17, 25, 40, 0.96), rgba(13, 19, 31, 0.96));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.13);
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  padding: 0.7rem 0.8rem;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 550;
+  transition: color 150ms ease, background 150ms ease, border-color 150ms ease;
+}
+
+.sidebar-link:hover {
+  background: rgba(30, 41, 59, 0.65);
+  color: #e2e8f0;
+}
+
+.sidebar-link-active {
+  border-color: rgba(129, 140, 248, 0.14);
+  background: rgba(99, 102, 241, 0.12);
+  color: #c7d2fe;
+}
+
+.sidebar-link svg {
+  height: 1rem;
+  width: 1rem;
+}
+
+.mobile-nav-link {
+  flex: 0 0 auto;
+  border: 1px solid #1e293b;
+  border-radius: 9999px;
+  padding: 0.4rem 0.7rem;
+  color: #94a3b8;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.mobile-nav-link:hover {
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.analysis-input {
+  background: rgba(8, 13, 24, 0.8);
+  border-color: rgba(51, 65, 85, 0.85);
+}
+
+.analysis-input:focus {
+  background: rgba(8, 13, 24, 0.96);
+}
+
+::selection {
+  background: rgba(129, 140, 248, 0.35);
+  color: #fff;
+}
+@media print {
+  :root, body, .dashboard-shell { background: #ffffff !important; color: #111827 !important; }
+  .sidebar, header, form, button, footer { display: none !important; }
+  [class~="lg:pl-64"] { padding-left: 0 !important; }
+  .panel { break-inside: avoid; border-color: #cbd5e1 !important; background: #ffffff !important; box-shadow: none !important; }
+  .panel *, main * { color: #111827 !important; }
+  main { max-width: none !important; padding: 0 !important; }
+  mark { border: 1px solid #64748b; background: #e2e8f0 !important; color: #111827 !important; }
+}
+

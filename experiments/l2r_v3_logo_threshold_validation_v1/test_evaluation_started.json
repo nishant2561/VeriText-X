@@ -1,0 +1,6 @@
+{
+  "status": "test_evaluation_started",
+  "test_csv_sha256": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9",
+  "threshold_file_sha256": "6d94f46dc6de833fe532c84fab2cfe41251332042d69af278f01e976d745c2ce",
+  "note": "A started marker prevents an accidental second test evaluation if this process fails."
+}

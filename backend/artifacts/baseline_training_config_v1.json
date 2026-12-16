@@ -1,0 +1,50 @@
+{
+  "model_id": "veritext-tfidf-logreg-v1",
+  "held_out_ai_source": "gpt-4",
+  "seed": 42,
+  "split_counts": {
+    "train": 7863,
+    "validation": 1389,
+    "test": 1802
+  },
+  "split_label_counts": {
+    "train": {
+      "0": 3595,
+      "1": 4268
+    },
+    "validation": {
+      "0": 635,
+      "1": 754
+    },
+    "test": {
+      "0": 1058,
+      "1": 744
+    }
+  },
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 100000,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "name": "LogisticRegression",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "prepared_csv_sha256": "8ebf73f915dcb461aa61262d8f50a9509db6d907346302d3fd6c8bada436deba",
+  "scikit_learn_version": "1.9.1",
+  "training_seconds": 11.535970200086012,
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 12,
+    "training_device": "cpu",
+    "nvidia_gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096"
+  },
+  "score_note": "API score is an uncalibrated signed decision margin, not a probability or confidence.",
+  "test_evaluation_deferred": true
+}

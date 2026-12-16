@@ -1,0 +1,71 @@
+{
+  "selected_checkpoint_epoch": 2,
+  "checkpoint_selection": "highest validation ROC-AUC; AI F1 tie-break",
+  "selected_validation_metrics_at_default_zero_margin": {
+    "sample_count": 1180,
+    "human_count": 198,
+    "ai_count": 982,
+    "accuracy": 0.9203389830508475,
+    "precision_ai_generated": 0.9294003868471954,
+    "recall_ai_generated": 0.9786150712830958,
+    "f1_ai_generated": 0.9533730158730159,
+    "roc_auc": 0.9605062848443704,
+    "human_false_positive_rate": 0.3686868686868687,
+    "confusion_matrix_labels": [
+      "human-written (0)",
+      "ai-generated (1)"
+    ],
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        125,
+        73
+      ],
+      [
+        21,
+        961
+      ]
+    ],
+    "threshold_ai_logit_minus_human_logit": 0.0,
+    "threshold_is_calibrated_probability": false,
+    "source_counts": {
+      "human": 198,
+      "GPT-3.5-Turbo": 400,
+      "GPT-4o": 198,
+      "Gemini-1.5-Pro": 184,
+      "Llama-3-70B-Instruct": 200
+    },
+    "domain_counts": {
+      "NewsArticle": 980,
+      "TravelTourism": 200
+    }
+  },
+  "threshold_selection": {
+    "selection_rule": "Minimize validation human false-positive rate subject to AI recall >= 0.80; ties prefer precision, recall, then higher cutoff.",
+    "policy_recall_floor": 0.8,
+    "selected": {
+      "threshold": 3.1534008979797363,
+      "recall_ai": 0.8105906313645621,
+      "human_false_positive_rate": 0.025252525252525252,
+      "precision_ai": 0.9937578027465668,
+      "f1_ai": 0.8928771733034212,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          193,
+          5
+        ],
+        [
+          186,
+          796
+        ]
+      ]
+    },
+    "validation_score_range": [
+      -4.670662879943848,
+      5.542852401733398
+    ],
+    "validation_score_std": 2.419510920928223
+  },
+  "validation_csv_sha256": "0b3706ac789b20232f3e0f2d4128ff89d44ca7a1032b40c246c809db0d92e18c",
+  "test_data_read": false,
+  "test_hash_expected_from_approved_baseline": "7e08739af41a671af1c5a9cb376be92953754c835707d43454038d3739d48ce9"
+}
